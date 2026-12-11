@@ -1,0 +1,413 @@
+{
+  "campusTarget": {
+    "course": "Praktikum Bahasa Inggris",
+    "lecturer": "Reski Ramadhani, S.Pd., M.Hum.",
+    "meetings": 14,
+    "minAttendancePercent": 75,
+    "gradingWeights": [
+      {
+        "label": "Attendance",
+        "percent": 10
+      },
+      {
+        "label": "Tasks",
+        "percent": 20
+      },
+      {
+        "label": "Middle Exam (UTS)",
+        "percent": 35
+      },
+      {
+        "label": "Final Exam (UAS)",
+        "percent": 35
+      }
+    ],
+    "certificationRule": {
+      "targetScore": 260,
+      "targetCefr": "A2",
+      "maxAttempts": 4,
+      "requirement": "Wajib sertifikasi EnglishScore pasca-UAS sebagai syarat sidang akhir.",
+      "fallback": "Jika belum mencapai A2-260 dalam 4 kesempatan, wajib mengikuti short-course dan Ujian ETP LP2B-MBKM ITG dengan skor minimal 400."
+    }
+  },
+  "testMechanics": {
+    "totalDurationMinutes": 40,
+    "scaleMin": 0,
+    "scaleMax": 599,
+    "cefrBands": [
+      {
+        "cefr": "Below A2",
+        "range": "0-199",
+        "min": 0,
+        "max": 199
+      },
+      {
+        "cefr": "A2",
+        "range": "200-299",
+        "min": 200,
+        "max": 299
+      },
+      {
+        "cefr": "B1",
+        "range": "300-399",
+        "min": 300,
+        "max": 399
+      },
+      {
+        "cefr": "B2",
+        "range": "400-499",
+        "min": 400,
+        "max": 499
+      },
+      {
+        "cefr": "C1",
+        "range": "500-599",
+        "min": 500,
+        "max": 599
+      }
+    ],
+    "sections": [
+      {
+        "name": "Grammar & Vocabulary",
+        "part": 1,
+        "realQuestions": 48,
+        "breakdown": "8 A2 + 16 B1 + 16 B2 + 8 C1",
+        "recommendedMinutes": 15,
+        "notes": "Menentukan jalur adaptif Reading & Listening serta membatasi skor total maksimum."
+      },
+      {
+        "name": "Reading",
+        "part": 2,
+        "realQuestions": 12,
+        "breakdown": "6 item/level pada jalur yang sesuai (A2-C1)",
+        "recommendedMinutes": 25,
+        "notes": "4 tipe tugas: Complete the text (A2), Sentence ordering (B1), Choose heading (B2), Comprehension (C1)."
+      },
+      {
+        "name": "Listening",
+        "part": 3,
+        "realQuestions": 12,
+        "breakdown": "6 item/level pada jalur yang sesuai (A2-C1)",
+        "recommendedMinutes": 20,
+        "notes": "Audio berkecepatan 150-190 wpm dan maksimal diputar 2 kali per soal."
+      }
+    ],
+    "adaptiveRules": [
+      {
+        "gvScore": "< 150",
+        "pathway": "Lowest / Early stop",
+        "maxTotalScore": 350
+      },
+      {
+        "gvScore": "150 - 249",
+        "pathway": "Breakthrough+ (A2/B1)",
+        "maxTotalScore": 450
+      },
+      {
+        "gvScore": "250 - 349",
+        "pathway": "Threshold+ (B1/B2)",
+        "maxTotalScore": 599
+      },
+      {
+        "gvScore": ">= 350",
+        "pathway": "Vantage+ (B2/C1)",
+        "maxTotalScore": 599
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "reading-a2-mcq",
+      "skill": "reading",
+      "level": "A2",
+      "title": "MCQ: Complete the Text (A2)",
+      "source": "Praktikum Bahasa Inggris (Hal. 14)",
+      "summary": "Mengisi kalimat rumpang pada teks pendek dengan mencocokkan makna konteks dan hubungan logis.",
+      "points": [
+        {
+          "heading": "Read the whole sentence carefully",
+          "detail": "Jangan hanya fokus pada bagian kosong; baca kata sebelum dan sesudah rumpang."
+        },
+        {
+          "heading": "Predict before looking at the options",
+          "detail": "Tebak jenis ide atau kata yang masuk akal secara logis sebelum membaca pilihan A/B/C."
+        },
+        {
+          "heading": "Use context clues",
+          "detail": "Cari kata kunci yang memberi petunjuk aktivitas, perasaan, atau alasan."
+        },
+        {
+          "heading": "Check meaning, not just grammar",
+          "detail": "Semua opsi bisa saja benar secara grammar, tetapi hanya satu yang cocok dengan konteks kalimat."
+        },
+        {
+          "heading": "Stay alert for logical connections",
+          "detail": "Perhatikan penghubung sebab-akibat (because, so), pertentangan (but, however), atau penambahan (also, and)."
+        }
+      ]
+    },
+    {
+      "id": "reading-b1-order",
+      "skill": "reading",
+      "level": "B1",
+      "title": "Sentence Rearrangement (B1)",
+      "source": "Praktikum Bahasa Inggris (Hal. 27-29)",
+      "summary": "Menyusun 3 kalimat A, B, C setelah kalimat pembuka menjadi paragraf yang runtut.",
+      "points": [
+        {
+          "heading": "Look for the Opening Sentence",
+          "detail": "Cari kalimat yang memperkenalkan topik (tempat, orang, atau aktivitas). Kalimat yang diawali But, So, This, Therefore jarang berada di posisi pertama."
+        },
+        {
+          "heading": "Use Connectors as Clues",
+          "detail": "Gunakan kata sambung (but, so, because, although, however, therefore, then, finally) sesuai fungsinya."
+        },
+        {
+          "heading": "Pay attention to Reference",
+          "detail": "Perhatikan kata ganti (he, she, it, they) dan demonstrativa (this, that, these, those); cari kalimat yang tidak bisa berdiri sendiri tanpa kalimat sebelumnya."
+        },
+        {
+          "heading": "Check Chronological Order & Elimination",
+          "detail": "Cek urutan waktu (First, Then, After that, Finally), eliminasi kalimat yang tidak mungkin di awal, lalu baca ulang paragraf utuh."
+        }
+      ]
+    },
+    {
+      "id": "reading-discourse-markers",
+      "skill": "reading",
+      "level": "B1",
+      "title": "Discourse Markers & Connectors",
+      "source": "Praktikum Bahasa Inggris (Hal. 30-36)",
+      "summary": "7 kelompok penanda wacana untuk menebak arah argumen dan hubungan antarkalimat.",
+      "categories": [
+        {
+          "name": "Adding Information",
+          "markers": [
+            "and",
+            "also",
+            "too",
+            "moreover",
+            "in addition",
+            "furthermore",
+            "besides"
+          ],
+          "function": "Menambah detail atau memperluas ide.",
+          "example": "The park is beautiful and very clean."
+        },
+        {
+          "name": "Contrast / Opposition",
+          "markers": [
+            "but",
+            "however",
+            "although",
+            "though",
+            "yet",
+            "whereas",
+            "on the other hand",
+            "nevertheless"
+          ],
+          "function": "Menunjukkan perbedaan atau gagasan yang berlawanan.",
+          "example": "I like shopping, but I prefer going to a real store."
+        },
+        {
+          "name": "Cause and Effect",
+          "markers": [
+            "because",
+            "since",
+            "as",
+            "so",
+            "therefore",
+            "thus",
+            "that's why",
+            "consequently",
+            "as a result"
+          ],
+          "function": "Menghubungkan sebab dan akibat.",
+          "example": "He was tired because he didn't sleep well."
+        },
+        {
+          "name": "Sequence / Order",
+          "markers": [
+            "first",
+            "next",
+            "then",
+            "after that",
+            "finally",
+            "in the end",
+            "at last"
+          ],
+          "function": "Menunjukkan urutan waktu atau tahapan proses.",
+          "example": "First, we visited the museum, then we went shopping."
+        },
+        {
+          "name": "Example / Illustration",
+          "markers": [
+            "for example",
+            "for instance",
+            "such as",
+            "like",
+            "in particular"
+          ],
+          "function": "Memperjelas ide dengan contoh konkret.",
+          "example": "Many fruits are rich in vitamin C, such as oranges and kiwis."
+        },
+        {
+          "name": "Comparison / Similarity",
+          "markers": [
+            "similarly",
+            "likewise",
+            "in the same way"
+          ],
+          "function": "Membandingkan dua hal yang serupa.",
+          "example": "She enjoys reading; likewise, her brother loves books."
+        },
+        {
+          "name": "Conclusion / Summary",
+          "markers": [
+            "in conclusion",
+            "to sum up",
+            "in short",
+            "therefore",
+            "as a result"
+          ],
+          "function": "Menutup atau menyimpulkan rangkaian ide.",
+          "example": "The project was successful. As a result, we got more funding."
+        }
+      ],
+      "annotatedPassage": {
+        "title": "The Future of Work",
+        "text": "In recent years, technology has changed the way people work. [For example], many companies now allow employees to work from home using online platforms. This has given workers more flexibility. [However], it has also created challenges, especially for those who struggle with self-discipline. [On the one hand], working remotely can save time and money, since people don't have to travel to the office. [On the other hand], it can sometimes make employees feel isolated from their colleagues. [Therefore], managers need to find ways to keep their teams connected. [In addition], technology such as artificial intelligence is starting to take over repetitive tasks. [As a result], workers will need to focus more on creative and problem-solving skills. [Similarly], communication and teamwork are becoming even more important. [Nevertheless], history shows that while some jobs disappear, new ones are usually created. [For instance], the rise of the internet produced jobs in web design, digital marketing, and software development. [In conclusion], the future of work will look very different from today. [To sum up], people who can adapt to new technologies and develop strong interpersonal skills will be the most successful."
+      }
+    },
+    {
+      "id": "reading-referencing-theme",
+      "skill": "reading",
+      "level": "B1",
+      "title": "Referencing, Paragraph Structure & Theme-Rheme",
+      "source": "Praktikum Bahasa Inggris (Hal. 39-46)",
+      "summary": "Cara melacak rujukan kata ganti, struktur paragraf umum EnglishScore, dan alur Theme-Rheme.",
+      "points": [
+        {
+          "heading": "4 Jenis Referencing",
+          "detail": "Pronoun (he, she, it, they, one), Demonstrative (this, that, these, those), Comparative (such, same, more, other, different, better, else), dan Substitution/Ellipsis (one/ones, do, so)."
+        },
+        {
+          "heading": "4 Pola Paragraph Structure",
+          "detail": "1) Topic Sentence -> Supporting Detail -> Closing/Result (paling sering di EnglishScore), 2) General Statement -> Example -> Comment, 3) Problem -> Explanation -> Solution, 4) Chronological (First, Then, Finally)."
+        },
+        {
+          "heading": "Theme-Rheme: Constant & Linear",
+          "detail": "Constant Theme mengulang topik awal yang sama di tiap kalimat. Linear Theme menjadikan Rheme (informasi baru) di kalimat 1 sebagai Theme (awal kalimat) di kalimat 2."
+        },
+        {
+          "heading": "Theme-Rheme: Split & Derived",
+          "detail": "Split Theme memecah satu topik besar menjadi dua sub-poin berurutan (First advantage... Second advantage...). Derived Theme memakai beberapa subjek berbeda di bawah satu payung topik utama."
+        }
+      ]
+    },
+    {
+      "id": "reading-b2-headings",
+      "skill": "reading",
+      "level": "B2",
+      "title": "Choose the Headings & Main Idea (B2)",
+      "source": "Praktikum Bahasa Inggris (Hal. 66-71)",
+      "summary": "Membedakan Topic, Topic Sentence, dan Main Idea untuk memilih heading yang merangkum seluruh teks.",
+      "points": [
+        {
+          "heading": "Skim for the gist first",
+          "detail": "Baca cepat untuk menangkap ide utama keseluruhan teks; jangan terjebak satu detail di tengah paragraf."
+        },
+        {
+          "heading": "Focus on Topic Sentence & Conclusion",
+          "detail": "Gabungkan kalimat awal (topik) dengan kalimat akhir (pesan utama atau solusi) untuk menentukan heading."
+        },
+        {
+          "heading": "Check for distractors",
+          "detail": "Waspadai pengecoh yang Too Specific (hanya membahas 1 contoh kecil) atau Too General (judul benar tapi terlalu luas)."
+        },
+        {
+          "heading": "Topic vs Topic Sentence vs Main Idea",
+          "detail": "Topic = subjek singkat (1 kata/frasa). Topic Sentence = kalimat nyata di paragraf. Main Idea = kalimat ide payung yang merangkum seluruh detail paragraf (sering diparafrase)."
+        }
+      ]
+    },
+    {
+      "id": "reading-c1-specific",
+      "skill": "reading",
+      "level": "C1",
+      "title": "Answering Specific Questions (C1)",
+      "source": "Praktikum Bahasa Inggris (Hal. 101)",
+      "summary": "Teknik membaca soal dulu, memindai sinonim/parafrase, dan menemukan bukti di supporting sentence.",
+      "points": [
+        {
+          "heading": "Read the questions first",
+          "detail": "Kenali fokus wh-question (who, what, when, why, how, where) sebelum membaca seluruh teks panjang."
+        },
+        {
+          "heading": "Underline keywords & scan for paraphrases",
+          "detail": "Jawaban jarang memakai kata yang persis sama dengan teks. Contoh: 'enough proof of harm' = 'more evidence points to the risks'."
+        },
+        {
+          "heading": "Check supporting sentences",
+          "detail": "Jawaban detail umumnya terletak pada supporting sentence di tengah paragraf."
+        }
+      ]
+    },
+    {
+      "id": "listening-a2-topics",
+      "skill": "listening",
+      "level": "A2",
+      "title": "Strategi Listening & 7 Topik Utama A2",
+      "source": "Praktikum Bahasa Inggris (Hal. 114, 118-120, 130-132)",
+      "summary": "Teknik membaca opsi lebih dulu, menangkap konteks pembicara, serta topik dan frasa arah (Directions).",
+      "points": [
+        {
+          "heading": "Read questions and options first",
+          "detail": "Kenali kata kunci yang dicari (waktu, alasan, tempat, sikap) sebelum audio dimulai."
+        },
+        {
+          "heading": "Catch context clues quickly",
+          "detail": "Identifikasi siapa yang berbicara (customer-waiter, teacher-student), di mana lokasinya, dan apa tujuannya."
+        },
+        {
+          "heading": "Focus on paraphrases, not exact words",
+          "detail": "Contoh: audio menyebut 'He missed the deadline', opsi benar tertulis 'He was late handing in the report.'"
+        },
+        {
+          "heading": "7 Topik A2 di Slide Perkuliahan",
+          "detail": "1) Personal & Social, 2) Shopping & Services, 3) Travel & Transport, 4) Health & Emergencies, 5) Work & Study, 6) Leisure & Culture, 7) Functional Listening (angka, tanggal, jam, harga, ekspresi sopan)."
+        },
+        {
+          "heading": "Frasa Kunci Directions",
+          "detail": "Go straight ahead, turn left/right, go past, cross the street, take the first/second left, opposite (berhadapan), next to/beside, between, at the corner of."
+        }
+      ]
+    },
+    {
+      "id": "gv-quick-guide",
+      "skill": "grammar",
+      "level": "A2",
+      "title": "Peta Materi Grammar & Vocabulary (Suplemen Mandiri)",
+      "source": "Analisis 100 soal EnglishScore + Validity Report (Suplemen luar slide dosen)",
+      "summary": "Slide Praktikum tidak memuat teori G&V, padahal Part 1 G&V mengunci jalur adaptif dan batas skor maksimal.",
+      "points": [
+        {
+          "heading": "Mengapa G&V krusial untuk target A2-260",
+          "detail": "Menurut Validity Report, skor G&V <150 membatasi skor total maks 350 dan mengarahkan ke jalur rendah; G&V >=150 membuka jalur Breakthrough+ (A2/B1)."
+        },
+        {
+          "heading": "Pola Grammar yang paling sering muncul di bank 50 soal",
+          "detail": "Verb patterns (need + to-infinitive vs -ing), tense & aspect (present perfect + yet/already, conditionals), passive voice (are made), comparatives/superlatives, relative pronouns, dan modal verbs."
+        },
+        {
+          "heading": "Pola Vocabulary yang paling sering muncul di bank 50 soal",
+          "detail": "Kolokasi alami (make/do, put in, meet a deadline), preposisi tetap, konjungsi/adverbial, serta nuansa makna dalam dialog kerja dan keseharian."
+        },
+        {
+          "heading": "Cara cepat berlatih",
+          "detail": "Baca kedua giliran dialog penuh untuk menangkap nada (formal/informal), posisi subjek, dan petunjuk waktu sebelum memilih opsi A/B/C."
+        }
+      ]
+    }
+  ]
+}

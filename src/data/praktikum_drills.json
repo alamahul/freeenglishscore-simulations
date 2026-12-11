@@ -1,0 +1,1192 @@
+{
+  "reading": [
+    {
+      "id": "prak-reading-a2-01",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 1,
+      "page": 16,
+      "title": "A Busy Weekend",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "I usually relax on Sundays, but this weekend I can't because I have to finish a project. I'll spend the whole day _____.",
+      "options": {
+        "A": "sleeping late in the morning",
+        "B": "working on my laptop at home",
+        "C": "watching football with my friends"
+      },
+      "correctKey": "B",
+      "answerText": "working on my laptop at home",
+      "answerSource": "verified_slide",
+      "explanation": "Cocok dengan konteks 'finish a project'."
+    },
+    {
+      "id": "prak-reading-a2-02",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 2,
+      "page": 16,
+      "title": "At the Supermarket",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "When I go to the supermarket, I always make a shopping list first. It helps me _____.",
+      "options": {
+        "A": "remember everything I need to buy",
+        "B": "drive to work faster in the morning",
+        "C": "choose which clothes to wear to school"
+      },
+      "correctKey": "A",
+      "answerText": "remember everything I need to buy",
+      "answerSource": "verified_slide",
+      "explanation": "Shopping list = mengingat daftar barang yang dibeli."
+    },
+    {
+      "id": "prak-reading-a2-03",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 3,
+      "page": 18,
+      "title": "The New Cafe",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "There's a new café near my house. People like going there because they can _____.",
+      "options": {
+        "A": "drink coffee and talk with friends",
+        "B": "play football in the big park",
+        "C": "buy clothes at low prices"
+      },
+      "correctKey": "A",
+      "answerText": "drink coffee and talk with friends",
+      "answerSource": "verified_slide",
+      "explanation": "Cafe = minum kopi dan bersosialisasi."
+    },
+    {
+      "id": "prak-reading-a2-04",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 4,
+      "page": 18,
+      "title": "My Favorite Sport",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "I enjoy swimming because it makes me feel relaxed. In the summer, I usually go to the pool to _____.",
+      "options": {
+        "A": "read books quietly in the library",
+        "B": "swim for an hour after school",
+        "C": "eat lunch with my colleagues"
+      },
+      "correctKey": "B",
+      "answerText": "swim for an hour after school",
+      "answerSource": "verified_slide",
+      "explanation": "Aktivitas yang cocok dengan kolam renang (pool)."
+    },
+    {
+      "id": "prak-reading-a2-05",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 5,
+      "page": 20,
+      "title": "A Family Tradition",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "Every Friday evening, my family eats together. It's the only time in the week when we can _____.",
+      "options": {
+        "A": "share stories and enjoy a meal",
+        "B": "practice English with our teacher",
+        "C": "go running around the park"
+      },
+      "correctKey": "A",
+      "answerText": "share stories and enjoy a meal",
+      "answerSource": "verified_slide",
+      "explanation": "Makan malam keluarga = berbagi cerita dan menikmati hidangan."
+    },
+    {
+      "id": "prak-reading-a2-06",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 6,
+      "page": 20,
+      "title": "Studying for Exams",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "I usually drink coffee in the evening, _____ I can stay awake to study longer.",
+      "options": {
+        "A": "because",
+        "B": "so that",
+        "C": "although"
+      },
+      "correctKey": "B",
+      "answerText": "so that",
+      "answerSource": "verified_slide",
+      "explanation": "Frasa 'so that I can stay awake' menyatakan tujuan."
+    },
+    {
+      "id": "prak-reading-a2-07",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 7,
+      "page": 22,
+      "title": "Preparing for a Test",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "I have a big exam tomorrow, so tonight I'll be _____.",
+      "options": {
+        "A": "playing video games with my friends",
+        "B": "studying in my room until late",
+        "C": "watching a movie at the cinema"
+      },
+      "correctKey": "B",
+      "answerText": "studying in my room until late",
+      "answerSource": "verified_slide",
+      "explanation": "Selaras dengan 'big exam tomorrow'."
+    },
+    {
+      "id": "prak-reading-a2-08",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 8,
+      "page": 22,
+      "title": "Cooking Dinner",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "My parents are coming home late, so I'm _____ for everyone.",
+      "options": {
+        "A": "cooking pasta in the kitchen",
+        "B": "sleeping in my bedroom",
+        "C": "going shopping for new clothes"
+      },
+      "correctKey": "A",
+      "answerText": "cooking pasta in the kitchen",
+      "answerSource": "verified_slide",
+      "explanation": "Sesuai dengan judul Cooking Dinner untuk semua orang."
+    },
+    {
+      "id": "prak-reading-a2-09",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 9,
+      "page": 24,
+      "title": "Feeling Tired",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "After running 10 kilometers this morning, I felt so tired that I just wanted to _____.",
+      "options": {
+        "A": "lie down and rest on the sofa",
+        "B": "go out dancing with my friends",
+        "C": "eat chocolate ice cream at the café"
+      },
+      "correctKey": "A",
+      "answerText": "lie down and rest on the sofa",
+      "answerSource": "verified_slide",
+      "explanation": "Logis setelah 'felt so tired'."
+    },
+    {
+      "id": "prak-reading-a2-10",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 10,
+      "page": 24,
+      "title": "A Rainy Day",
+      "instruction": "Choose the best words to complete the text.",
+      "passage": "It was raining heavily outside, so we decided to _____.",
+      "options": {
+        "A": "play board games at home",
+        "B": "have a picnic in the park",
+        "C": "go swimming at the beach"
+      },
+      "correctKey": "A",
+      "answerText": "play board games at home",
+      "answerSource": "verified_slide",
+      "explanation": "Masuk akal saat hujan deras di luar."
+    },
+    {
+      "id": "prak-reading-a2-11",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 11,
+      "page": 53,
+      "title": "Social Media Influence",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Social media allows people to share opinions instantly, but it can also be dangerous when _____.",
+      "options": {
+        "A": "information spreads without being checked for accuracy",
+        "B": "users connect with friends from around the world",
+        "C": "companies promote their products and services"
+      },
+      "correctKey": "A",
+      "answerText": "information spreads without being checked for accuracy",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Slide 53-54: menjelaskan sisi berbahaya media sosial."
+    },
+    {
+      "id": "prak-reading-a2-12",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 12,
+      "page": 53,
+      "title": "Evening Walks",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Every evening, Tom takes his dog for a walk in the park. He enjoys the fresh air and listening to music. After the walk, _____.",
+      "options": {
+        "A": "he feeds his dog and makes dinner",
+        "B": "he goes swimming at the local pool",
+        "C": "he visits his grandmother in another city"
+      },
+      "correctKey": "A",
+      "answerText": "he feeds his dog and makes dinner",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Rutinitas malam harian Tom bersama anjingnya."
+    },
+    {
+      "id": "prak-reading-a2-13",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 13,
+      "page": 53,
+      "title": "Weekend Plans",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Sarah wanted to spend her weekend hiking in the mountains, but _____. So, she stayed at home and worked on her assignments instead.",
+      "options": {
+        "A": "the weather forecast predicted heavy rain",
+        "B": "she had already bought new hiking shoes",
+        "C": "her friends also enjoy outdoor activities"
+      },
+      "correctKey": "A",
+      "answerText": "the weather forecast predicted heavy rain",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menjadi alasan logis mengapa Sarah batal mendaki dan tinggal di rumah."
+    },
+    {
+      "id": "prak-reading-a2-14",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 14,
+      "page": 53,
+      "title": "Studying Abroad",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Many students dream of studying abroad because it allows them to learn about different cultures. However, some hesitate because _____.",
+      "options": {
+        "A": "universities abroad have excellent reputations",
+        "B": "they are afraid of living far from home",
+        "C": "it helps them become more independent"
+      },
+      "correctKey": "B",
+      "answerText": "they are afraid of living far from home",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Penghubung 'However, some hesitate' menuntut alasan keraguan."
+    },
+    {
+      "id": "prak-reading-a2-15",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 15,
+      "page": 53,
+      "title": "Online Learning",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "During the pandemic, most universities switched to online classes. This helped students continue their education, _____.",
+      "options": {
+        "A": "so they could communicate with classmates easily",
+        "B": "because digital platforms provided useful resources",
+        "C": "but many missed the interaction of face-to-face learning"
+      },
+      "correctKey": "C",
+      "answerText": "but many missed the interaction of face-to-face learning",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Memperkenalkan kontras kekurangan kelas daring setelah manfaatnya."
+    },
+    {
+      "id": "prak-reading-a2-16",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 16,
+      "page": 53,
+      "title": "Holiday at the Beach",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Last summer, Daniel spent a week at the beach. He liked swimming and collecting shells. In the evenings, _____.",
+      "options": {
+        "A": "he helped his uncle fix the roof",
+        "B": "he studied hard for his final exams",
+        "C": "he joined his friends for a barbecue"
+      },
+      "correctKey": "C",
+      "answerText": "he joined his friends for a barbecue",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Aktivitas sore hari yang konsisten dengan suasana liburan pantai."
+    },
+    {
+      "id": "prak-reading-a2-17",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 17,
+      "page": 86,
+      "title": "Busy at Work",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Laura has been staying late at the office all week. _____ She hopes to finish the report before Friday's deadline.",
+      "options": {
+        "A": "She enjoys spending extra time with her colleagues.",
+        "B": "She has been working on a very demanding project.",
+        "C": "She already submitted the report last week."
+      },
+      "correctKey": "B",
+      "answerText": "She has been working on a very demanding project.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menjelaskan sebab lembur dan selaras dengan target deadline Jumat."
+    },
+    {
+      "id": "prak-reading-a2-18",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 18,
+      "page": 86,
+      "title": "Study Motivation",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Alex joined an online English course last month. _____ He tries to watch at least one lesson video every evening.",
+      "options": {
+        "A": "He feels tired after work and usually skips the lessons.",
+        "B": "He wants to improve his communication skills for work.",
+        "C": "He already speaks English fluently and doesn't need practice."
+      },
+      "correctKey": "B",
+      "answerText": "He wants to improve his communication skills for work.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menjelaskan motivasi mengikuti kursus tiap malam."
+    },
+    {
+      "id": "prak-reading-a2-19",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 19,
+      "page": 86,
+      "title": "Flight Delay",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Our flight to Bangkok was delayed for two hours. _____ We spent the time having coffee and reading magazines at the gate.",
+      "options": {
+        "A": "We didn't have to wait long before boarding.",
+        "B": "The airline gave us free drinks as an apology.",
+        "C": "We arrived at the airport exactly on time."
+      },
+      "correctKey": "B",
+      "answerText": "The airline gave us free drinks as an apology.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Konsisten dengan kondisi delay dua jam di gate."
+    },
+    {
+      "id": "prak-reading-a2-20",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 20,
+      "page": 86,
+      "title": "Group Project",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "Our group presentation went very well yesterday. _____ Everyone contributed and worked hard to prepare the slides.",
+      "options": {
+        "A": "We were nervous because we didn't practice at all.",
+        "B": "The teacher said it was one of the best presentations.",
+        "C": "The projector stopped working during our talk."
+      },
+      "correctKey": "B",
+      "answerText": "The teacher said it was one of the best presentations.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Mendukung klaim bahwa presentasi berjalan sangat baik."
+    },
+    {
+      "id": "prak-reading-a2-21",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 21,
+      "page": 86,
+      "title": "Online Shopping (Fit)",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "I ordered a new pair of shoes online last week. _____ The color and size are exactly what I wanted.",
+      "options": {
+        "A": "They arrived yesterday and fit me perfectly.",
+        "B": "The shop doesn't deliver to my area.",
+        "C": "I'm still waiting for them to be shipped."
+      },
+      "correctKey": "A",
+      "answerText": "They arrived yesterday and fit me perfectly.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Warna dan ukuran hanya bisa dipastikan setelah barang tiba."
+    },
+    {
+      "id": "prak-reading-a2-22",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 22,
+      "page": 86,
+      "title": "Team Meeting",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "The manager organized a short meeting this morning. _____ Everyone discussed ideas for the new advertising campaign.",
+      "options": {
+        "A": "Some staff members couldn't attend because they were busy.",
+        "B": "It was very productive, and several useful suggestions were made.",
+        "C": "The meeting was cancelled due to a technical problem."
+      },
+      "correctKey": "B",
+      "answerText": "It was very productive, and several useful suggestions were made.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Selaras dengan kalimat lanjutan bahwa semua berdiskusi ide kampanye."
+    },
+    {
+      "id": "prak-reading-a2-23",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "complete-text",
+      "level": "A2",
+      "num": 23,
+      "page": 86,
+      "title": "Traffic",
+      "instruction": "Choose the best sentence or phrase to complete the text.",
+      "passage": "The traffic was heavy this morning. _____ I still managed to arrive at the office before the meeting started.",
+      "options": {
+        "A": "I left home a bit earlier than usual.",
+        "B": "My car broke down on the way to work.",
+        "C": "I decided to take a day off and stay home."
+      },
+      "correctKey": "A",
+      "answerText": "I left home a bit earlier than usual.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menjelaskan bagaimana pembicara tetap tiba sebelum rapat walau macet."
+    },
+    {
+      "id": "prak-reading-b1-01",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 1,
+      "page": 37,
+      "title": "Learning a New Language",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Many people today are interested in learning foreign languages.",
+      "sentences": {
+        "A": "However, some learners find it difficult to keep practicing regularly.",
+        "B": "It helps them to communicate better when they travel abroad.",
+        "C": "That's why teachers often suggest joining a language club or practicing with friends."
+      },
+      "correctKey": "BCA",
+      "answerSource": "verified_slide",
+      "explanation": "B (alasan umum dengan 'It') -> A (hambatan 'However') -> C (solusi 'That's why')."
+    },
+    {
+      "id": "prak-reading-b1-02",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 2,
+      "page": 37,
+      "title": "A Day at the Beach",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Last weekend we went to the beach with some friends.",
+      "sentences": {
+        "A": "Still, it was a wonderful day and we made lots of happy memories.",
+        "B": "Unfortunately, it started raining in the afternoon, so we had to go home early.",
+        "C": "We played volleyball, swam in the sea, and had a picnic together."
+      },
+      "correctKey": "CBA",
+      "answerSource": "verified_slide",
+      "explanation": "C (aktivitas awal) -> B (kejadian siang 'Unfortunately') -> A (penutup 'Still')."
+    },
+    {
+      "id": "prak-reading-b1-03",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 3,
+      "page": 37,
+      "title": "Using Smartphones",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Smartphones are now part of daily life for almost everyone.",
+      "sentences": {
+        "A": "Doctors recommend taking short breaks to avoid these health issues.",
+        "B": "But, spending too much time on phones can cause eye problems and stress.",
+        "C": "People use them to chat with friends, shop online, or even pay bills."
+      },
+      "correctKey": "CBA",
+      "answerSource": "verified_slide",
+      "explanation": "C (manfaat 'People use them') -> B (dampak negatif 'But') -> A (saran dokter merujuk 'these health issues')."
+    },
+    {
+      "id": "prak-reading-b1-04",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 4,
+      "page": 59,
+      "title": "The Benefits of Volunteering",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Volunteering is not only about helping others but also about personal growth.",
+      "sentences": {
+        "A": "At the same time, volunteers often develop important skills such as teamwork and leadership.",
+        "B": "Many young people, for example, use volunteering experiences to strengthen their job applications.",
+        "C": "It allows individuals to connect with their community and make a real difference."
+      },
+      "correctKey": "CAB",
+      "answerSource": "inferred_from_passage",
+      "explanation": "C (pengembangan 'It allows') -> A ('At the same time') -> B (contoh spesifik 'for example')."
+    },
+    {
+      "id": "prak-reading-b1-05",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 5,
+      "page": 59,
+      "title": "Climate Change Solutions",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Climate change is one of the biggest challenges humanity faces today.",
+      "sentences": {
+        "A": "For instance, renewable energy sources like solar and wind can reduce our dependence on fossil fuels.",
+        "B": "Governments, businesses, and individuals must all work together to find solutions.",
+        "C": "Another important step is to encourage sustainable lifestyles, such as reducing waste and conserving water."
+      },
+      "correctKey": "BAC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "B (pernyataan umum solusi) -> A (contoh pertama 'For instance') -> C ('Another important step')."
+    },
+    {
+      "id": "prak-reading-b1-06",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 6,
+      "page": 59,
+      "title": "Learning a New Skill",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Many people want to learn new skills in their free time.",
+      "sentences": {
+        "A": "For example, some people learn cooking or photography because they find it fun.",
+        "B": "Others take courses that can help them in their future jobs.",
+        "C": "The main reason is that learning something new makes life more interesting."
+      },
+      "correctKey": "CAB",
+      "answerSource": "inferred_from_passage",
+      "explanation": "C (alasan utama) -> A ('For example, some people') -> B ('Others...')."
+    },
+    {
+      "id": "prak-reading-b1-07",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 7,
+      "page": 59,
+      "title": "Using Public Transport",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "In big cities, public transport is a good way to move around.",
+      "sentences": {
+        "A": "It is usually cheaper and faster than driving a car.",
+        "B": "However, sometimes buses and trains can be very crowded.",
+        "C": "Still, many people prefer it because it saves time and money."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (kelebihan) -> B (kekurangan 'However') -> C (simpulan 'Still')."
+    },
+    {
+      "id": "prak-reading-b1-08",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 8,
+      "page": 59,
+      "title": "Online Shopping",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Today, more and more people are shopping online.",
+      "sentences": {
+        "A": "They like it because it is easy and they can buy things from home.",
+        "B": "On the other hand, sometimes products look different from the pictures.",
+        "C": "That's why many customers check reviews before they buy."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (kelebihan) -> B (sisi lain 'On the other hand') -> C (tindakan 'That's why')."
+    },
+    {
+      "id": "prak-reading-b1-09",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 9,
+      "page": 59,
+      "title": "Smartphones (Balance)",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Smartphones have become a big part of modern life.",
+      "sentences": {
+        "A": "People use them to stay in touch, search for information, and play games.",
+        "B": "However, too much screen time can cause problems like poor sleep.",
+        "C": "Therefore, it is important to use them wisely and take breaks."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (fungsi umum) -> B (masalah 'However') -> C (kesimpulan 'Therefore')."
+    },
+    {
+      "id": "prak-reading-b1-10",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 10,
+      "page": 59,
+      "title": "Reading Books",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Reading books has many benefits.",
+      "sentences": {
+        "A": "It helps people improve their vocabulary and writing skills.",
+        "B": "In addition, books can reduce stress and make people more creative.",
+        "C": "For these reasons, many teachers encourage students to read regularly."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (manfaat 1) -> B ('In addition' manfaat 2) -> C (penutup 'For these reasons')."
+    },
+    {
+      "id": "prak-reading-b1-11",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 11,
+      "page": 90,
+      "title": "Beach Pollution",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "The beaches near the city used to be very clean and popular with tourists.",
+      "sentences": {
+        "A": "So, local authorities have started a campaign to clean the beaches every weekend.",
+        "B": "But now, plastic waste and bottles can be seen almost everywhere.",
+        "C": "They hope this will bring back more visitors in the summer."
+      },
+      "correctKey": "BAC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "B (masalah sekarang 'But now') -> A (solusi 'So') -> C (harapan dari 'this')."
+    },
+    {
+      "id": "prak-reading-b1-12",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 12,
+      "page": 90,
+      "title": "City Tourism",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "The city used to receive few international tourists.",
+      "sentences": {
+        "A": "After the new airport opened, more direct flights became available.",
+        "B": "As a result, local businesses began to grow rapidly.",
+        "C": "However, some hotels were not prepared for the sudden increase in visitors."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (pemicu bandara baru) -> B ('As a result') -> C (dampak tak terduga 'However')."
+    },
+    {
+      "id": "prak-reading-b1-13",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 13,
+      "page": 90,
+      "title": "Customer Service",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "The front desk received several complaints about long waiting times.",
+      "sentences": {
+        "A": "To address this, the hotel introduced a self-check-in kiosk.",
+        "B": "As a result, guests can now check in within two minutes.",
+        "C": "Still, some visitors prefer speaking directly with the receptionist."
+      },
+      "correctKey": "ABC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "A (solusi 'To address this') -> B (hasil 'As a result') -> C (catatan kontras 'Still')."
+    },
+    {
+      "id": "prak-reading-b1-14",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "sentence-order",
+      "level": "B1",
+      "num": 14,
+      "page": 90,
+      "title": "Guest Experience",
+      "instruction": "Put the sentences in the correct order to complete the text.",
+      "openingSentence": "Several guests mentioned in reviews that the staff seemed unfriendly.",
+      "sentences": {
+        "A": "Because of this feedback, the hotel organized a new customer service workshop.",
+        "B": "Interestingly, most employees thought their communication was fine.",
+        "C": "After training, guests began to report a better experience."
+      },
+      "correctKey": "BAC",
+      "answerSource": "inferred_from_passage",
+      "explanation": "B (fakta awal sikap staf) -> A ('Because of this feedback' mengadakan workshop) -> C (hasil setelah pelatihan)."
+    },
+    {
+      "id": "prak-reading-b2-01",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 1,
+      "page": 72,
+      "title": "Smartphones: Communication & Dependence",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Over the past few decades, smartphones have completely changed the way people communicate. Not only can we call and send messages, but we can also browse the internet, use social media, and even work directly from our phones. Many people now rely on them as their main tool for daily life. However, this dependence has also raised concerns. Some experts warn that excessive smartphone use can reduce face-to-face interaction, harm sleep quality, and increase stress levels. Despite these issues, it is clear that smartphones will remain an essential part of modern society because of their convenience and efficiency.",
+      "options": {
+        "A": "Smartphones are useful for calling and sending messages.",
+        "B": "Smartphones have benefits but also create problems if overused.",
+        "C": "Many people now work directly from their smartphones.",
+        "D": "Experts warn that smartphones can cause stress and poor sleep."
+      },
+      "correctKey": "B",
+      "answerText": "Smartphones have benefits but also create problems if overused.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Mencakup kedua sisi teks (manfaat luas + risiko penggunaan berlebihan), bukan hanya satu detail."
+    },
+    {
+      "id": "prak-reading-b2-02",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 2,
+      "page": 72,
+      "title": "Smartphones: Daily Uses vs Screen Time",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Most people today cannot imagine living without their smartphones. These devices are used not only for making calls but also for sending messages, browsing the internet, shopping, and even learning new skills. However, experts warn that too much screen time can harm our eyes and reduce face-to-face communication.",
+      "options": {
+        "A": "Smartphones are dangerous to our health.",
+        "B": "Smartphones have many uses but can also cause problems.",
+        "C": "People prefer shopping online instead of face-to-face.",
+        "D": "Communication has changed completely because of smartphones."
+      },
+      "correctKey": "B",
+      "answerText": "Smartphones have many uses but can also cause problems.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Merangkum kegunaan beragam dan peringatan efek sampingnya."
+    },
+    {
+      "id": "prak-reading-b2-03",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 3,
+      "page": 72,
+      "title": "Recycling for the Environment",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Recycling is one of the easiest ways to protect the environment. By separating paper, plastic, and glass from other waste, people can help reduce the amount of garbage in landfills. Recycling also saves natural resources and reduces pollution.",
+      "options": {
+        "A": "Pollution is the biggest problem in cities.",
+        "B": "Recycling is an effective way to protect the environment.",
+        "C": "People should stop using plastic.",
+        "D": "Landfills are becoming too large."
+      },
+      "correctKey": "B",
+      "answerText": "Recycling is an effective way to protect the environment.",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Kalimat utama di awal langsung didukung detail cara dan manfaat daur ulang."
+    },
+    {
+      "id": "prak-reading-b2-04",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 4,
+      "page": 72,
+      "title": "Healthy Breakfast",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "For many people, breakfast is the most important meal of the day. Eating a healthy breakfast gives us energy and helps us concentrate better at school or work. Studies show that those who skip breakfast often feel tired and may overeat later in the day.",
+      "options": {
+        "A": "The dangers of skipping breakfast",
+        "B": "Why breakfast matters",
+        "C": "How to cook a healthy meal"
+      },
+      "correctKey": "B",
+      "answerText": "Why breakfast matters",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Mencakup manfaat sarapan dan dampak melewatkannya."
+    },
+    {
+      "id": "prak-reading-b2-05",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 5,
+      "page": 72,
+      "title": "Public Transport in Cities",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Public transport is becoming increasingly popular in large cities. More people are choosing buses and trains instead of cars because they are cheaper, faster, and better for the environment. Governments are also investing in new metro lines and bus routes to reduce traffic jams and pollution.",
+      "options": {
+        "A": "Cars are still the most popular way to travel",
+        "B": "The growth of public transportation in cities",
+        "C": "How governments waste money on transport"
+      },
+      "correctKey": "B",
+      "answerText": "The growth of public transportation in cities",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menjelaskan naiknya penggunaan transportasi umum dan dukungan infrastruktur."
+    },
+    {
+      "id": "prak-reading-b2-06",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 6,
+      "page": 72,
+      "title": "Workplace Stress",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "In today's fast-paced world, many employees struggle to balance their professional and personal lives. Longer working hours, constant emails, and pressure to meet deadlines have all contributed to higher levels of stress. While some argue that technology makes work easier, it also means that workers are often expected to be available at all times. Experts suggest that people should set clear boundaries, such as turning off work phones after office hours, to maintain a healthier lifestyle.",
+      "options": {
+        "A": "Why technology is useful for workers",
+        "B": "The growing problem of stress at work",
+        "C": "The importance of meeting deadlines"
+      },
+      "correctKey": "B",
+      "answerText": "The growing problem of stress at work",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Topik utama adalah stres kerja dan penyebab serta solusinya."
+    },
+    {
+      "id": "prak-reading-b2-07",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 7,
+      "page": 72,
+      "title": "Electric Cars",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Governments around the world are encouraging the use of electric cars to fight climate change. Unlike traditional vehicles, electric cars produce no exhaust gases, making them better for the environment. However, they are still more expensive than petrol cars, and charging stations are not yet widely available. Despite these challenges, sales are increasing every year, showing that more people are ready to make the switch to greener transport.",
+      "options": {
+        "A": "The challenges and future of electric cars",
+        "B": "Why petrol cars are cheaper and faster",
+        "C": "How governments build new highways"
+      },
+      "correctKey": "A",
+      "answerText": "The challenges and future of electric cars",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Membahas keunggulan, hambatan harga/charging, dan pertumbuhan penjualan."
+    },
+    {
+      "id": "prak-reading-b2-08",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 8,
+      "page": 93,
+      "title": "Travel Photography",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "These days, most travelers take hundreds of photos during their trips and share them online. Some even choose their destinations based on how 'Instagrammable' a place looks. Of course, photography can be a great way to remember an experience. But if we spend too much time taking pictures, we might forget to actually enjoy the moment. Sometimes, it's better to put down the phone and simply take in the view.",
+      "options": {
+        "A": "The importance of sharing your trips online",
+        "B": "Enjoying experiences instead of photographing them",
+        "C": "How to take perfect travel photos"
+      },
+      "correctKey": "B",
+      "answerText": "Enjoying experiences instead of photographing them",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Pesan penutup menekankan menikmati momen tanpa terpaku ponsel."
+    },
+    {
+      "id": "prak-reading-b2-09",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 9,
+      "page": 93,
+      "title": "Social Media Highlight Reel",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "It's easy to believe that everyone else's life is perfect when you look at social media. People share their happiest moments, their vacations, and their achievements. What we don't see are the boring days, the failures, and the quiet moments in between. This constant comparison can make people feel like they're not good enough. In reality, most people's lives are far more ordinary than they appear online. It's important to remember that social media is a highlight reel, not a full story.",
+      "options": {
+        "A": "The negative effects of social media comparison",
+        "B": "How to become popular online",
+        "C": "Why people share their vacations"
+      },
+      "correctKey": "A",
+      "answerText": "The negative effects of social media comparison",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menyoroti dampak perbandingan diri terhadap gambaran semu media sosial."
+    },
+    {
+      "id": "prak-reading-b2-10",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 10,
+      "page": 93,
+      "title": "Online Privacy & Digital Traces",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Every time we use the internet, we leave behind digital traces. Companies collect data about our interests, purchases, and even location. This information helps businesses provide personalized ads, but it also raises concerns. Many people don't realize how much of their private life is being recorded and analyzed. Laws about online privacy differ between countries, and users rarely read the 'terms and conditions.' To stay safe, we need to be more aware of what we share and who we share it with.",
+      "options": {
+        "A": "The hidden cost of living online",
+        "B": "Why online shopping is popular",
+        "C": "How to start your own website"
+      },
+      "correctKey": "A",
+      "answerText": "The hidden cost of living online",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Mengulas jejak digital, pengumpulan data pribadi, dan kewaspadaan privasi."
+    },
+    {
+      "id": "prak-reading-b2-11",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 11,
+      "page": 93,
+      "title": "Working Alongside AI",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Artificial intelligence is no longer science fiction; it's part of our everyday lives. AI helps doctors detect diseases, assists teachers in grading, and powers voice assistants in our homes. Yet, many people worry that machines might replace human workers. While some jobs will disappear, new opportunities will also emerge in technology, design, and data analysis. The key is not to fear AI, but to learn how to work alongside it. Humans and machines can achieve much more together than separately.",
+      "options": {
+        "A": "How AI is changing the way we live and work",
+        "B": "Robots are taking over the world",
+        "C": "The dangers of artificial intelligence"
+      },
+      "correctKey": "A",
+      "answerText": "How AI is changing the way we live and work",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Berimbang antara manfaat keseharian AI dan adaptasi dunia kerja."
+    },
+    {
+      "id": "prak-reading-b2-12",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 12,
+      "page": 93,
+      "title": "Shared Climate Responsibility",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Climate change is one of the biggest challenges facing humanity. Scientists agree that rising temperatures are linked to human activity. We can already see its impact in stronger storms, melting glaciers, and longer droughts. While governments have a major role in reducing emissions, individuals also make a difference. Simple actions, saving energy, reducing waste, using public transport, can add up. Protecting the planet isn't someone else's job; it's everyone's responsibility.",
+      "options": {
+        "A": "How we can all fight climate change",
+        "B": "Why global warming is unstoppable",
+        "C": "The history of weather patterns"
+      },
+      "correctKey": "A",
+      "answerText": "How we can all fight climate change",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menekankan peran pemerintah maupun tindakan individu."
+    },
+    {
+      "id": "prak-reading-b2-13",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "choose-heading",
+      "level": "B2",
+      "num": 13,
+      "page": 93,
+      "title": "Myth of Multitasking",
+      "instruction": "Choose the best heading or main idea for the passage.",
+      "passage": "Many people pride themselves on their ability to multitask. They check emails during meetings, reply to messages while studying, and juggle multiple projects at once. However, research shows that the brain cannot truly focus on more than one complex task at a time. What feels like efficiency is often just rapid switching between activities, leading to more mistakes and stress. Attention, like energy, is limited. When it's divided, quality suffers. In an age that rewards speed, slowing down may actually be the smarter choice. Concentration allows for depth, creativity, and accuracy, qualities multitasking often destroys. True productivity is not about doing more, but about doing one thing well.",
+      "options": {
+        "A": "The dangers of multitasking in modern life",
+        "B": "How to manage your time efficiently",
+        "C": "Why people enjoy working under pressure"
+      },
+      "correctKey": "A",
+      "answerText": "The dangers of multitasking in modern life",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Menguraikan mengapa multitasking menurunkan fokus, kualitas, dan memicu stres."
+    },
+    {
+      "id": "prak-reading-c1-01",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "comprehension",
+      "level": "C1",
+      "num": 1,
+      "page": 103,
+      "title": "Remote Work and Productivity",
+      "instruction": "Read the text and answer the question.",
+      "passage": "In the past, working from home was unusual, but today it has become common in many professions. Employees often enjoy the flexibility, saving time on commuting and being able to manage their own schedules. For parents or people with long travel times, this change can be life-changing. However, not everyone agrees that remote work is perfect. Some managers feel it is difficult to measure productivity when they cannot see employees directly. Others argue that it can harm teamwork, since colleagues may lose the chance to collaborate face to face. Still, research shows that when clear goals and good communication are in place, many remote workers perform better than expected.",
+      "question": "What is one concern some managers have about remote work?",
+      "options": {
+        "A": "That teamwork becomes more difficult",
+        "B": "That employees travel too far to work",
+        "C": "That employees prefer flexible schedules"
+      },
+      "correctKey": "A",
+      "answerText": "That teamwork becomes more difficult",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Parafrase dari 'it can harm teamwork, since colleagues may lose the chance to collaborate face to face'."
+    },
+    {
+      "id": "prak-reading-c1-02",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "comprehension",
+      "level": "C1",
+      "num": 2,
+      "page": 105,
+      "title": "Artificial Intelligence in Recruitment",
+      "instruction": "Read the text and answer the question.",
+      "passage": "In recent years, many companies have started using artificial intelligence (AI) to screen job applicants. Algorithms can quickly analyse thousands of CVs, identifying keywords and filtering out candidates who do not meet basic requirements. Proponents argue that this saves time and reduces human bias, since decisions are based on data rather than personal impressions. However, critics caution that AI can reproduce existing inequalities if the data used to train the system reflects past discrimination. For example, if a company has historically hired more men than women, the algorithm may continue to favour male applicants. Others worry about transparency: when candidates are rejected, they often have no idea why. As a result, regulators are beginning to discuss whether stricter rules are needed to make automated hiring fairer.",
+      "question": "What is one criticism of using AI in recruitment mentioned in the text?",
+      "options": {
+        "A": "It can reinforce existing biases in hiring",
+        "B": "It completely removes the role of human recruiters",
+        "C": "It guarantees more diversity in the workplace"
+      },
+      "correctKey": "A",
+      "answerText": "It can reinforce existing biases in hiring",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Parafrase dari 'AI can reproduce existing inequalities if the data used to train the system reflects past discrimination'."
+    },
+    {
+      "id": "prak-reading-c1-03",
+      "source": "Slide Praktikum Dosen",
+      "skill": "reading",
+      "taskType": "comprehension",
+      "level": "C1",
+      "num": 3,
+      "page": 107,
+      "title": "The Future of Higher Education",
+      "instruction": "Read the text and answer the question.",
+      "passage": "Universities around the world are under pressure to adapt to the digital age. Online learning platforms have expanded access to education, allowing students to take courses from prestigious institutions without leaving their homes. Advocates suggest that this democratises knowledge and reduces costs, making higher education available to more people than ever before. Yet, there are concerns that online education cannot fully replace the traditional university experience. Face-to-face interaction with professors and peers is seen as essential for developing critical thinking, teamwork, and professional networks. Moreover, the rise of online platforms may push universities to operate more like businesses, focusing on market demand rather than academic values. The future of higher education may therefore depend on finding a balance between accessibility and quality.",
+      "question": "What challenge does online education create for universities?",
+      "options": {
+        "A": "It forces them to balance accessibility with maintaining quality",
+        "B": "It completely eliminates the need for professors and staff",
+        "C": "It reduces the importance of critical thinking in the curriculum"
+      },
+      "correctKey": "A",
+      "answerText": "It forces them to balance accessibility with maintaining quality",
+      "answerSource": "inferred_from_passage",
+      "explanation": "Kalimat penutup menegaskan tantangan 'finding a balance between accessibility and quality'."
+    }
+  ],
+  "listeningLabs": [
+    {
+      "id": "prak-listening-directions",
+      "title": "Travel & Transport: Map Directions",
+      "page": 128,
+      "slideImage": "/slides/slide_128_0.jpg",
+      "prompt": "Gunakan peta pada slide perkuliahan dan frasa arah untuk menebak tempat tujuan (Post Office, Underground station, Cinema, Bus Station), serta lengkapi latihan fill-in-the-blank di bawah ini.",
+      "gapFills": [
+        {
+          "sentence": "The school is _____ the library and the park.",
+          "answer": "between"
+        },
+        {
+          "sentence": "Go straight, then _____ left at the supermarket.",
+          "answer": "turn"
+        },
+        {
+          "sentence": "The bank is _____ the post office, across the street.",
+          "answer": "opposite"
+        },
+        {
+          "sentence": "Turn right at the corner, and the restaurant is _____ your right.",
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "id": "prak-listening-shopping",
+      "title": "Shopping & Services Worksheet",
+      "page": 123,
+      "slideImage": "/slides/slide_123_1.png",
+      "answerImage": "/slides/slide_124_1.jpg",
+      "prompt": "Latihan Shopping & Service dari slide dosen (dapat dibandingkan langsung dengan kunci jawaban slide 124).",
+      "gapFills": []
+    },
+    {
+      "id": "prak-listening-health",
+      "title": "Health & Emergencies: Symptoms & Medicine Labels",
+      "page": 138,
+      "slideImage": "/slides/slide_138_1.jpg",
+      "secondaryImage": "/slides/slide_133_0.png",
+      "prompt": "Identifikasi gejala pasien (S136-137) dan lengkapi instruksi dosis label obat (S138-139).",
+      "symptomsVerified": [
+        "a. A cough",
+        "b. A headache",
+        "c. Sore eyes"
+      ],
+      "gapFills": [
+        {
+          "sentence": "Gap (b)",
+          "answer": "two"
+        },
+        {
+          "sentence": "Gap (c)",
+          "answer": "two"
+        },
+        {
+          "sentence": "Gap (d) hours",
+          "answer": "24"
+        },
+        {
+          "sentence": "Gap (e) hours",
+          "answer": "eight"
+        },
+        {
+          "sentence": "Gap (f) tablets",
+          "answer": "one or two"
+        },
+        {
+          "sentence": "Gap (g) a day",
+          "answer": "twice"
+        }
+      ]
+    },
+    {
+      "id": "prak-listening-work",
+      "title": "Work & Study: Job Matching",
+      "page": 142,
+      "slideImage": "/slides/slide_142_0.jpg",
+      "prompt": "Cocokkan 6 gambar pekerjaan pada slide 142 dengan deskripsi percakapan.",
+      "gapFills": []
+    }
+  ]
+}
